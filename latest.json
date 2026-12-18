@@ -1,0 +1,15 @@
+{
+ "build": 143,
+ "version": "1.0.143",
+ "date": "2026-12-18T16:37:50.473361Z",
+ "android": {
+  "file": "PolyFlowOffline-1.0.143.apk",
+  "sha256": "45be988e9dcde0cbe4d0c5c4da068467f64067b673f5ffab4cb1b20023a420d6",
+  "size": 29321873
+ },
+ "windows": {
+  "file": "PolyFlowOffline-Setup-1.0.143.exe",
+  "sha256": "61145c9b1fa58b850fa73c26ee4bfa152b03440fbab5678e93e86995697dc645",
+  "size": 15474849
+ }
+}
